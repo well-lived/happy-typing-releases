@@ -1,28 +1,24 @@
-<a href="https://happytyping.welllived.cn/"><img src="assets/happy-typing.png" width="100%" alt="Happy Typing"></a>
+<a href="https://happytyping.welllived.cn/"><img src="assets/pond.svg" width="100%" alt="Happy Typing · 你敲一个字，它就追一步。一只像素小鸭追着光标跑过湖畔。"></a>
 
-<p align="center"><strong>在 Mac 上，给每一次敲键添一点小动静。</strong></p>
-
+<p align="center"><strong>给 Mac 装上打字动效和按键声。下一行，有小鸭陪你写。</strong></p>
 <p align="center">
-  <a href="https://happytyping.welllived.cn/download/mac"><strong>下载 Mac 版</strong></a>　·　
-  <a href="https://happytyping.welllived.cn/">去官网试打</a>　·　
-  <a href="https://my.welllived.cn/#/product/happy-typing/skins">逛逛皮肤商店</a>
+  <a href="https://happytyping.welllived.cn/download/mac"><img src="assets/download.svg" width="210" alt="下载 Mac 版"></a>
+  <a href="https://happytyping.welllived.cn/"><img src="assets/try.svg" width="210" alt="去官网试打"></a>
 </p>
 
-### 今天，想让谁陪你写字？
+### 再写一句，看看它能不能跟上。
 
-写下第一行，一只像素小鸭摇摇晃晃地追着光标跑。换成游锦鲤，字里行间就多了一尾小鱼。
+用你习惯的输入法，照常打字。像素小鸭迈着小短腿追过来。换上「游锦鲤」，就有一尾鱼游过刚写下的句子。
 
-<img src="assets/typing-demo.gif" width="100%" alt="Happy Typing 实际打字动效，像素小鸭跟随光标，锦鲤游过文字">
+<img src="assets/typing-demo.gif" width="100%" alt="Happy Typing 实际打字效果，像素小鸭和游锦鲤随输入移动">
 
-### 也有安静的陪伴
+### 夜深了，让字里行间长出一片叶子。
 
-打开自带的「枝蔓」，照常用你喜欢的输入法。写着写着，句子下面会长出新叶，偶尔还开一朵小花。
+关掉按键声，换上自带的「枝蔓」。写着写着，句子底下悄悄开了花。
 
-<img src="assets/vines-in-notes.png" width="100%" alt="备忘录里，一行手冲咖啡笔记下方长出了枝叶和小花">
+<img src="assets/vines-in-notes.png" width="100%" alt="用备忘录记下手冲咖啡配方，文字下方长出枝叶和小花">
 
-**想听键盘的声音？** 试几种键声，挑一种合耳的。动效和声音可以分开开关。
-
-**写累了？** 在「小憩」里选一场 15 分钟的檐下雨，起身走走，等雨停了再回来。
+<p align="center"><a href="https://my.welllived.cn/#/product/happy-typing/skins"><strong>挑一个陪你写字的小伙伴 →</strong></a></p>
 
 ---
 
